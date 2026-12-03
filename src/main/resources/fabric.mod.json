@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "radiomarca",
+  "version": "1.0.0",
+  "name": "Radio en Minecraft",
+  "description": "Enciende y apaga la radio con Shift derecho.",
+  "environment": "client",
+  "entrypoints": { "client": ["es.radiomarca.RadioMod"] },
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}
